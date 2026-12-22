@@ -1,0 +1,18 @@
+# notes:
+# Single col. width: 8.5 cm	Double col. width: 17cm
+# pdf is permissable but not preferred, best to default to eps
+
+text.usetex:         True                         # default to TeX interpreter of strings
+text.latex.preamble: \usepackage{amsmath}\usepackage{amssymb} # some useful TeX packages
+font.family:         sans-serif                   # Roman like
+font.sans-serif:     Helvetica                    # classic latex font
+axes.grid:           True                         # include grid
+font.size:           9                           # matching caption fontsize (\small)
+axes.labelsize:      9                           # for fig.supxlabel and fig.supylabel
+axes.titlesize:      9
+figure.labelsize:    9
+legend.fontsize:     9
+xtick.direction:     in                           # axes ticks in to save space
+ytick.direction:     in
+axes.axisbelow:      True                         # place grid underneath, otherwise it's messy
+lines.linewidth:     1.0
